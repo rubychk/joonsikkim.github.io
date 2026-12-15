@@ -4,12 +4,62 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Joonsik (Joon) Kim — University of Toronto</title>
-<meta name="description" content="Joonsik Kim is a PhD candidate in Sociology at the University of Toronto specializing in political and economic sociology." />
+<meta name="description" content="Joonsik Kim is a PhD candidate in Sociology at the University of Toronto specializing in cultural, political, and economic sociology." />
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&family=Source+Sans+3:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css" />
+<style>
+  /* Home: classic academic layout — portrait sidebar + bio */
+  .home {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 400px);
+    gap: clamp(2.5rem, 5vw, 4rem);
+    align-items: start;
+    max-width: 1120px;
+    padding: 4rem 0 3rem;
+  }
+  .home-side { position: sticky; top: 2rem; order: 2; }
+  .home-main { order: 1; }
+  .home-side .portrait { margin: 0; max-width: 100%; }
+  .home-side .portrait img { width: 100%; height: auto; }
+  .side-meta {
+    margin-top: 1.2rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .side-meta p { margin: 0; }
+  .side-links {
+    list-style: none;
+    margin: 1rem 0 0;
+    padding: 1rem 0 0;
+    border-top: 1px solid var(--rule);
+    display: grid;
+    gap: 0.45rem;
+    font-size: 0.88rem;
+  }
+  .side-links a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .side-links a:hover { color: var(--accent); border-color: var(--accent); }
+  .home-main h1.display { margin-bottom: 0.5rem; }
+  .home-main .fields {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin: 0 0 2rem;
+  }
+  .home-main .bio { margin-top: 0; max-width: 64ch; }
+  @media (max-width: 800px) {
+    .home { grid-template-columns: 1fr; gap: 1.6rem; padding: 2rem 0 1.5rem; }
+    .home-side { position: static; order: 0; }
+    .home-side .portrait { margin: 0; max-width: 100%; }
+    .home-side .portrait img { max-height: none; }
+    .side-meta { margin-top: 1rem; font-size: 0.88rem; }
+    .home-main .fields { margin-bottom: 1.4rem; }
+  }
+</style>
 <script src="theme.js"></script>
 
 <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
@@ -32,33 +82,40 @@
 </header>
 
 <main class="shell" data-screen-label="Home">
-  <section class="hero">
-    <div class="name-block">
-      <div class="eyebrow">PhD Candidate, Sociology</div>
-      <h1 class="display" data-comment-anchor="524a89fd78-h1">Joonsik (Joon) Kim</h1>
-      <div class="affiliation" data-comment-anchor="4929880706-div">
-        <strong>University of Toronto</strong>
-      </div>
-    </div>
-
+  <section class="home">
+   <aside class="home-side">
     <figure class="portrait">
-      <img src="profile.png" alt="Portrait of Joonsik Kim" />
+      <img src="profile.png" alt="Joonsik Kim presenting at a talk" />
     </figure>
-
-    <div class="bio">
-      <p>I am a PhD candidate in Sociology at the University of Toronto, specializing in political and economic sociology, with a focus on comparative-historical analysis. Broadly, I am interested in how the social meanings of money shape financial outcomes, particularly in the context of state–society relations.</p>
-
-      <p>My dissertation examines national pension fund management in the United States, Canada, and South Korea. Drawing on archival data from consensus-building committees and legislative hearings, it analyzes how policymakers, business, and labor representatives contested the principles of fund management in the late 1990s—and how these struggles produced three distinct investment patterns that persist today.</p>
-
-      <p>In a similar vein, I also explore how the social meaning of foreign exchange reserves constrained central banks' reserve-management strategies, as well as the conditions under which state efforts to mobilize household savings can become politically acceptable or unacceptable.</p>
+    <div class="side-meta">
+      <p>PhD Candidate</p>
+      <p>Department of Sociology</p>
+      <p>University of Toronto</p>
+      <ul class="side-links">
+        <li><a href="mailto:joonsik.kim@mail.utoronto.ca">joonsik.kim@mail.utoronto.ca</a></li>
+        <li><a href="cv.pdf" target="_blank" rel="noopener">CV (PDF) ↗</a></li>
+      </ul>
     </div>
+   </aside>
+
+   <div class="home-main">
+    <h1 class="display">Joonsik (Joon) Kim</h1>
+    <p class="fields">Cultural, Political &amp; Economic Sociology · Comparative-Historical Analysis</p>
+    <div class="bio">
+      <p>I am a PhD candidate in sociology at the University of Toronto, specializing in cultural, political, and economic sociology, with a focus on comparative-historical analysis. Broadly, my research examines how the social meanings of public monies shape financial and political outcomes, particularly in the context of state–society relations.</p>
+
+      <p>My dissertation and book project, titled <em>“Earmarking People’s Money: The Limits of National Pension Financialization in the United States, Canada, and South Korea,”</em> compares debates over national pension funds in these three countries. Drawing on archival data from consensus-building committees and legislative hearings, the project analyzes how policymakers, business representatives, labor representatives, and policy experts contested the principles of fund management and governance in the late 1990s and how these struggles shaped three distinct patterns of pension fund investment and governance that persist today. Rather than treating financialization as an inevitable process, the project understands it as an uneven social and cultural process that can be disrupted by policy actors.</p>
+
+      <p>Beyond national pension funds, I also explore state–society dynamics through the study of other forms of public monies, including foreign exchange reserves, state-led savings programs, and fiscal surpluses, with an empirical focus on Taiwan and South Korea.</p>
+    </div>
+   </div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="shell">
-    <div>© Joonsik Kim, 2026</div>
-    <div>Last updated · May 2026 <span class="credit">· Designed by R.K</span></div>
+    <div>© Joonsik Kim</div>
+    <div>Last updated · December 2026 <span class="credit">· Designed by R.K</span></div>
   </div>
 </footer>
 

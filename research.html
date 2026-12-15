@@ -9,6 +9,39 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&family=Source+Sans+3:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css" />
+<style>
+  /* Research: section names in a left column, entries fill the right */
+  .research-grid {
+    max-width: none;
+    display: grid;
+    grid-template-columns: 13rem minmax(0, 1fr);
+    column-gap: clamp(2rem, 5vw, 4rem);
+    padding-bottom: 2rem;
+  }
+  .research-grid > h2,
+  .research-grid > .entries {
+    margin: 0;
+    padding: 2.2rem 0;
+    border-top: 1px solid var(--rule);
+  }
+  .research-grid > h2:first-child,
+  .research-grid > h2:first-child + .entries { border-top: 0; padding-top: 0; }
+  .research-grid > h2 {
+    grid-column: 1;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    border-bottom: 0;
+    display: block;
+  }
+  .research-grid > .entries { grid-column: 2; }
+  .research-grid .entry .note { max-width: 72ch; }
+  @media (max-width: 800px) {
+    .research-grid { grid-template-columns: 1fr; }
+    .research-grid > h2 { grid-column: 1; padding: 1.8rem 0 0.8rem; }
+    .research-grid > .entries { grid-column: 1; border-top: 0; padding: 0 0 0.5rem; }
+    .research-grid > h2:first-child { padding-top: 0; }
+  }
+</style>
 <script src="theme.js"></script>
 
 <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
@@ -32,33 +65,33 @@
 
 <main class="shell" data-screen-label="Research">
   <section class="page-head">
-    <div class="eyebrow">Research</div>
+    <div class="eyebrow"><span class="dot"></span>Research</div>
   </section>
 
-  <section class="prose">
+  <section class="prose research-grid">
     <h2>Dissertation</h2>
     <div class="entries">
       <article class="entry">
-        <div class="role">Dissertation · In Progress</div>
-        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">Earmarking People's Money: The (Non-)Financialization of National Pensions in the US, Canada, and South Korea</h3>
+        <div class="role">Dissertation &amp; Book Project · In Progress</div>
+        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">Earmarking People's Money: The Limits of National Pension Financialization in the United States, Canada, and South Korea</h3>
         <div class="meta">
-          <span class="authors">Kim, Joonsik</span>
+          <span class="authors">Joonsik Kim</span>
           <span class="sep">·</span>
           <span class="venue">University of Toronto</span>
         </div>
-        <p class="note">Examines how business, labor, and the state contested principles of pension fund management in the late 1990s, producing three distinct investment patterns that persist today.</p>
+        <p class="note">Examines how policymakers, business and labor representatives, and policy experts contested the principles of pension fund management and governance in the late 1990s, shaping three distinct patterns of investment and governance that persist today.</p>
       </article>
     </div>
 
     <h2>Publication</h2>
     <div class="entries">
       <article class="entry">
-        <div class="role">Peer-reviewed article · 2025</div>
-        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">About the Patient Named Taiwan: The Rise of Doctors in Taiwanese Party Politics</h3>
+        <div class="role">Peer-reviewed article · 2026</div>
+        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">About the Patient Named Taiwan: The Rise of Doctors in Party Politics</h3>
         <div class="meta">
           <span class="authors">Kim, Joonsik &amp; Sida Liu</span>
           <span class="sep">·</span>
-          <span class="venue">Journal of Contemporary Asia</span>
+          <span class="venue">Journal of Contemporary Asia 56 (2): 263–83</span>
         </div>
         <div class="links">
           <a href="https://doi.org/10.1080/00472336.2025.2488904" target="_blank" rel="noopener">DOI ↗</a>
@@ -69,28 +102,44 @@
     <h2>Working Projects</h2>
     <div class="entries">
       <article class="entry">
-        <div class="role">R&amp;R · Peer-reviewed journal</div>
+        <div class="role">Under review</div>
         <h3 class="title" style="font-family: &quot;Times New Roman&quot;">Earmarking Foreign Reserves: Constraining the Financialization of State Asset Management</h3>
         <div class="meta">
-          <span class="authors">Kim, Joonsik</span>
+          <span class="authors">Joonsik Kim</span>
         </div>
         <p class="note">Early Career Workshop Award — Society for the Advancement of Socio-Economics (SASE)</p>
       </article>
 
       <article class="entry">
         <div class="role">Under review</div>
-        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">The Weight of Credit: Relational Work in Savings Mobilization</h3>
+        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">The Weight of Credit: Relational Earmarking and the Politics of Savings Mobilization</h3>
         <div class="meta">
-          <span class="authors">Kim, Joonsik</span>
+          <span class="authors">Joonsik Kim</span>
         </div>
       </article>
 
       <article class="entry">
-        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">The Boundary of the State: The Non-Financialization of U.S. Social Security</h3>
+        <div class="role">Manuscript available</div>
+        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">The Boundaries of the State: Redirective Boundary Work and a Failed Attempt to Financialize U.S. Social Security</h3>
         <div class="meta">
-          <span class="authors">Kim, Joonsik</span>
+          <span class="authors">Joonsik Kim</span>
         </div>
-        <p class="note">(manuscript available)</p>
+      </article>
+
+      <article class="entry">
+        <div class="role">In progress</div>
+        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">Earmarking People's Money: Democratization of National Pension Fund Governance in South Korea</h3>
+        <div class="meta">
+          <span class="authors">Joonsik Kim</span>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="role">In progress</div>
+        <h3 class="title" style="font-family: &quot;Times New Roman&quot;">Spending Now or Saving for the Future: The Politics of Fiscal Surpluses in Taiwan and South Korea</h3>
+        <div class="meta">
+          <span class="authors">Joonsik Kim</span>
+        </div>
       </article>
     </div>
   </section>
@@ -98,8 +147,8 @@
 
 <footer class="site-footer">
   <div class="shell">
-    <div>© Joonsik Kim, 2026</div>
-    <div>Last updated · May 2026 <span class="credit">· Designed by R.K</span></div>
+    <div>© Joonsik Kim</div>
+    <div>Last updated · December 2026 <span class="credit">· Designed by R.K</span></div>
   </div>
 </footer>
 

@@ -2,14 +2,14 @@
 // Persists via localStorage (cross-page) AND postMessage (so file edits stick).
 
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
-  "palette": "cream-bronze",
+  "palette": "slate-mono",
   "mode": "light",
   "fonts": "source",
   "research": "default"
 }/*EDITMODE-END*/;
 
 const STORAGE_KEYS = {
-  palette: "jk.palette",
+  palette: "jk.palette.v2",
   mode: "jk.mode",
   fonts: "jk.fonts",
   research: "jk.research"
@@ -70,7 +70,7 @@ function App() {
           { key: "ivory-crimson",    colors: ["#ffffff", "#0e0e0e", "#8b2c2c"] },
           { key: "parchment-forest", colors: ["#f5f3ee", "#1f1f1f", "#3a5a40"] },
           { key: "oxford-blue",      colors: ["#fafaf7", "#14171f", "#1e3a66"] },
-          { key: "slate-mono",       colors: ["#f7f7f5", "#14140f", "#46464a"] },
+          { key: "slate-mono",       colors: ["#f8f8f9", "#111113", "#3f3f46"] },
           { key: "terracotta",       colors: ["#fbf7f1", "#1c1610", "#b15a3a"] },
           { key: "plum",             colors: ["#faf7f7", "#1a1417", "#5a2e55"] }
         ];

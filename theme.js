@@ -2,7 +2,7 @@
    Runs before paint to avoid FOUC. */
 (function () {
   try {
-    var palette = localStorage.getItem("jk.palette") || "cream-bronze";
+    var palette = localStorage.getItem("jk.palette.v2") || "slate-mono";
     var mode    = localStorage.getItem("jk.mode")    || "light";
     var fonts   = localStorage.getItem("jk.fonts")   || "source";
     var research = localStorage.getItem("jk.research") || "default";
